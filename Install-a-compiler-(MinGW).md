@@ -13,3 +13,5 @@ Download [MinGW-W64](http://sourceforge.net/projects/mingw-w64/files/Toolchains%
 
 Compile COMMAND `gcc 파일명.c`  
 Print COMMAND `.\a.exe`  
+
+더 편리한 환경 구축하기 (복잡함) https://rasino.tistory.com/307
