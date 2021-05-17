@@ -9,6 +9,7 @@ Download [MinGW-W64](http://sourceforge.net/projects/mingw-w64/files/Toolchains%
 운영체제가 이 컴파일러를 인식하도록...   
 
     시스템 환경 변수 편집 >> 환경 변수 >> 시스템 변수 - Path 선택 후 - 편집 >> 새로 만들기 >> 설치된 경로\bin >> 확인  
+    *default C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin
 
 Compile COMMAND `gcc 파일명.c`  
 Print COMMAND `.\a.exe`  
